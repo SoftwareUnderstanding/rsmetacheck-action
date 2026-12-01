@@ -24,7 +24,7 @@ jobs:
         uses: actions/checkout@v6
 
       - name: Run RsMetaCheck
-        uses: SoftwareUnderstanding/rsmetacheck-action@0.3.6
+        uses: SoftwareUnderstanding/rsmetacheck-action@0.3.9
         # optional arguments
         with:
           pitfalls_output: "./pitfalls_outputs" 

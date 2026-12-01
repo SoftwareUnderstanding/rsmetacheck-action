@@ -14,7 +14,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Run RSMetaCheck
-        uses: SoftwareUnderstanding/rs-metacheck-action@0.3.6
+        uses: SoftwareUnderstanding/rs-metacheck-action@0.3.9
         with:
           verbose: "true"
           # github_token: "${{ secrets.GITHUB_TOKEN }}"  # optional, raises GitHub API rate limits
